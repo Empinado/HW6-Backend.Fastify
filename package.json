@@ -1,0 +1,20 @@
+{
+  "name": "hw_6",
+  "version": "1.0.0",
+  "description": "Homework 6: Node.js Event Loop, modules and Fastify REST API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/tasks/fastify-basic/server.js",
+    "start:crud": "node src/tasks/fastify-crud/server.js",
+    "event:order": "node src/tasks/event-loop/task1-order-prediction.js",
+    "event:io-cpu": "node src/tasks/event-loop/io-vs-cpu.js",
+    "modules:cjs": "node src/tasks/modules/demo.cjs",
+    "modules:esm": "node src/tasks/modules/demo.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fastify": "^5.6.2"
+  }
+}
